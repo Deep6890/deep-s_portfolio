@@ -64,8 +64,28 @@ export const kaggleNotebooks = [
   }
 ]
 
-// GitHub Repositories (Auto-updated: 7/12/2026, 11:57:10 am IST)
+// GitHub Repositories (Auto-updated: 8/12/2026, 3:27:30 pm IST)
 export const githubRepos = [
+  {
+    "id": 1488148240,
+    "name": "itue301-exam-24aiml018-A",
+    "description": "No description",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "url": "https://github.com/Deep6890/itue301-exam-24aiml018-A",
+    "updatedAt": "2026-12-08T08:17:43Z"
+  },
+  {
+    "id": 1486804038,
+    "name": "AutoCare",
+    "description": "No description",
+    "stars": 0,
+    "forks": 0,
+    "language": "Dart",
+    "url": "https://github.com/Deep6890/AutoCare",
+    "updatedAt": "2026-12-07T09:18:56Z"
+  },
   {
     "id": 1306455370,
     "name": "awdf",
